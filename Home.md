@@ -17,13 +17,15 @@ There are multiple ways to download/install __`torrentfile`__.
 
 Using pip:
 
-  pip install torrentfile
+`pip install torrentfile`
 
 Using git:
 
-  git clone https://github.com/alexpdev/torrentfile.git
-  cd torrentfile
-  python setup.py install
+```
+git clone https://github.com/alexpdev/torrentfile.git
+cd torrentfile
+python setup.py install
+```
 
 Precompiled binaries for linux and windows can also be found on the releases page.
 > If the latest binaries cannot be found, please open an Issue 
